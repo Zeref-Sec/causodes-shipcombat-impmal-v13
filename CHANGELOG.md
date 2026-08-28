@@ -1,3 +1,7 @@
+## v2.3.1
+- Fix "manifest contained the following unknown keys: allowBugReporter" warning: this flag has needed to live under `flags.allowBugReporter` rather than the manifest root since Foundry 0.8.3, but it was left at root since the initial commit. Not actually V13-specific — every Foundry version's manifest validator flags it
+- Add a `bugs` URL pointing at this fork's issue tracker (required by the Bug Reporter module alongside the flag)
+
 ## v2.3.0
 - Restore Foundry V13 compatibility (compatibility.minimum lowered from 14 to 13; verified against 13.351, maximum raised to 14 so V14 worlds keep working)
 - No functional code changes were required: sheet registration already used the `foundry.applications.apps.DocumentSheetConfig` V13-era API and actor/item sub-types are declared via the V11+ `documentTypes` manifest field, both of which are unchanged between V13 and V14

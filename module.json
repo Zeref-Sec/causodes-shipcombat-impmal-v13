@@ -2,7 +2,7 @@
   "id": "causodes-shipcombat-impmal",
   "title": "Causodes's Ship Combat (Imperium Maledictum)",
   "description": "Imperium Maledictum integration for Causodes's Ship Combat (Core). Registers actor/item types, the system adapter, and CSS theming.",
-  "version": "2.3.0",
+  "version": "2.3.1",
   "compatibility": {
     "minimum": "13",
     "verified": "13.351",
@@ -83,12 +83,13 @@
         "hbs",
         "json"
       ]
-    }
+    },
+    "allowBugReporter": true
   },
   "url": "https://github.com/Zeref-Sec/causodes-shipcombat-impmal-v13",
-  "download": "https://github.com/Zeref-Sec/causodes-shipcombat-impmal-v13/archive/refs/tags/v2.3.0.zip",
+  "bugs": "https://github.com/Zeref-Sec/causodes-shipcombat-impmal-v13/issues",
+  "download": "https://github.com/Zeref-Sec/causodes-shipcombat-impmal-v13/archive/refs/tags/v2.3.1.zip",
   "manifest": "https://github.com/Zeref-Sec/causodes-shipcombat-impmal-v13/releases/latest/download/module.json",
   "readme": "https://github.com/Zeref-Sec/causodes-shipcombat-impmal-v13/blob/main/README.md",
-  "changelog": "https://github.com/Zeref-Sec/causodes-shipcombat-impmal-v13/blob/main/CHANGELOG.md",
-  "allowBugReporter": true
+  "changelog": "https://github.com/Zeref-Sec/causodes-shipcombat-impmal-v13/blob/main/CHANGELOG.md"
 }
